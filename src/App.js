@@ -5,7 +5,7 @@ function App() {
 
   return (
     <div style={{ textAlign: "center", marginTop: "50px" }}>
-      <h1>App del 🌦️</h1>
+      <h1>App del Clima 🌦️</h1>
 
       <input
         type="text"
